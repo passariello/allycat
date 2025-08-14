@@ -10,7 +10,7 @@ nest_asyncio
 
 ## pytorch - cpu version (much lighter than GPU version)
 --extra-index-url https://download.pytorch.org/whl/cpu
-torch==2.6.0+cpu
+torch==2.7.1+cpu
 
 # Milvus
 pymilvus==2.5.5
